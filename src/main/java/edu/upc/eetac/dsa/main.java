@@ -10,8 +10,8 @@ public class main {
         User user = new User("1", "Toni");
 
         //Guardar en singleton
-        Singleton singleton = Singleton.getInstance();
-        singleton.setUser(user);
+        Singleton singleton1 = Singleton.getInstance();
+        singleton1.setUser(user);
 
 
         //I18N
@@ -19,7 +19,7 @@ public class main {
         ResourceBundle bundle = ResourceBundle.getBundle("messages", locale);
 
         //Juntar y escribr en la pantalla
-        String welcomeMessage = bundle.getString("welcome");
+        String welcomeMessage = bundle.getString("l1");
         String formatted = MessageFormat.format(welcomeMessage, Singleton.getInstance().getUserName());
 
         System.out.println(formatted);
